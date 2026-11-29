@@ -126,7 +126,7 @@
     "comments": 0,
     "labels": [],
     "body_preview": "Hi Patrick,  this is not a bug report, just a thank-you.  Thank you for so many years of help, and for sharing Grappelli with all of us. I have been building Django admins on Grappelli for a long time, and it has been a solid, beautiful and very patient base for all of them. Thank you for answering questions, for keeping it alive release after release, and for the care that obviously goes into it....",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
