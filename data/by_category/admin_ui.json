@@ -19,7 +19,7 @@
       "Djangonaut Space :rocket:"
     ],
     "body_preview": "### Context: Hi, I'm a Djangonaut contributing to this project as part of the current session of Djangonaut Space. My teammates and I all ran into problems using the Contributing page to get our dev environment set up, most of which had to do with failing tests that we would have had trouble debugging without Velda's answers to our questions.  Initially I was just going to open a PR to to add the...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
