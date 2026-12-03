@@ -551,7 +551,7 @@
     "comments": 1,
     "labels": [],
     "body_preview": "### Describe the bug  When the Query devtools switch to picture-in-picture, `PiPProvider` opens the popup with `window.open('', 'TSQD-Devtools-Panel', ...)` and then writes to `pip.document`. The window name is fixed. If a window with that name already exists in the same browsing context group but belongs to another origin (for example the devtools popup of a second app on another localhost port,...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
