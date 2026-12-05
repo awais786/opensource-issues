@@ -16,7 +16,7 @@
     "comments": 0,
     "labels": [],
     "body_preview": "Found while reviewing #1966 (device grant consumption), where the analogous gap for device codes was closed. Pre-existing and unrelated to oauthlib 4.0.1.  ## Problem  For the authorization code grant, oauthlib's `AuthorizationCodeGrant.create_token_response` calls two validator hooks in sequence, one after the other:  1. `save_token(token, request)`, which is `OAuth2Validator.save_bearer_token`....",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
@@ -43,7 +43,7 @@
       "enhancement"
     ],
     "body_preview": "**Is your feature request related to a problem? Please describe.**  The setting `DCR_ENABLED` from https://github.com/django-oauth/django-oauth-toolkit/pull/1728 enables both RFC 7591 and 7592. There is no way to cleanly enable just DCR. It is not required that a server support management if it provides DCR capabilities. [RFC 7592](https://www.rfc-editor.org/info/rfc7592/#:~:text=Not%20all%20autho...",
-    "is_new": true,
+    "is_new": false,
     "priority": "medium",
     "is_bug": false,
     "is_feature": true,
