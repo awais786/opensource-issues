@@ -1,32 +1,5 @@
 [
   {
-    "id": 6706840676,
-    "repo": "strawberry-graphql/strawberry-django",
-    "ecosystem": "django",
-    "ecosystem_label": "Django",
-    "category": "graphql",
-    "category_label": "GraphQL",
-    "number": 1005,
-    "title": "OffsetPaginated can't be used with an async BasePermission",
-    "url": "https://github.com/strawberry-graphql/strawberry-django/issues/1005",
-    "author": "vitosamson",
-    "author_avatar": "https://avatars.githubusercontent.com/u/6261065?v=4",
-    "created_at": "2026-11-30T21:41:11Z",
-    "updated_at": "2026-11-30T21:41:11Z",
-    "comments": 0,
-    "labels": [
-      "bug"
-    ],
-    "body_preview": "<!-- Provide a general summary of the bug in the title above. -->  <!--- This template is entirely optional and can be removed, but is here to help both you and us. --> <!--- Anything on lines wrapped in comments like these will not show up in the final text. -->  ## Describe the Bug  When trying to add a permission derived from `BasePermission` to an `OffsetPaginated` field via `offset_paginated(...",
-    "is_new": true,
-    "priority": "high",
-    "is_bug": true,
-    "is_feature": false,
-    "is_security": false,
-    "is_good_first_issue": false,
-    "is_help_wanted": false
-  },
-  {
     "id": 6666952271,
     "repo": "strawberry-graphql/strawberry-django",
     "ecosystem": "django",
@@ -45,7 +18,7 @@
       "bug"
     ],
     "body_preview": "`DjangoListConnection` returns an incorrect `total_count` if the underlying `QuerySet` has `distinct=true`. The same problem has already been addressed in #792, however `DjangoListConnection` bypasses the fix by accessing `_strawberry_total_count` directly: [relay/list_connection.py:65](https://github.com/strawberry-graphql/strawberry-django/blob/062c859c6b5408f84646b87a9295b8951ef5287e/strawberry...",
-    "is_new": true,
+    "is_new": false,
     "priority": "high",
     "is_bug": true,
     "is_feature": false,
