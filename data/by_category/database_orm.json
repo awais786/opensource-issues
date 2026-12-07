@@ -66,7 +66,7 @@
     "comments": 0,
     "labels": [],
     "body_preview": "## Description of the Bug Report  `JSONParser.parse_relationships` reads every member of the `relationships` object with `field_data.get(\"data\")`, without checking that the member is an object (`rest_framework_json_api/parsers.py:52` on `main`, identical in the released 9.0.0). A write document whose relationship member is not an object therefore raises `AttributeError` **while the request body is...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,

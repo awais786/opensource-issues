@@ -1,32 +1,5 @@
 [
   {
-    "id": 6666952271,
-    "repo": "strawberry-graphql/strawberry-django",
-    "ecosystem": "django",
-    "ecosystem_label": "Django",
-    "category": "graphql",
-    "category_label": "GraphQL",
-    "number": 1004,
-    "title": "Wrong total_count in DjangoListConnection after .distinct() call",
-    "url": "https://github.com/strawberry-graphql/strawberry-django/issues/1004",
-    "author": "BestCrazyNoob",
-    "author_avatar": "https://avatars.githubusercontent.com/u/86408695?v=4",
-    "created_at": "2026-11-28T15:03:24Z",
-    "updated_at": "2026-11-28T15:03:24Z",
-    "comments": 0,
-    "labels": [
-      "bug"
-    ],
-    "body_preview": "`DjangoListConnection` returns an incorrect `total_count` if the underlying `QuerySet` has `distinct=true`. The same problem has already been addressed in #792, however `DjangoListConnection` bypasses the fix by accessing `_strawberry_total_count` directly: [relay/list_connection.py:65](https://github.com/strawberry-graphql/strawberry-django/blob/062c859c6b5408f84646b87a9295b8951ef5287e/strawberry...",
-    "is_new": false,
-    "priority": "high",
-    "is_bug": true,
-    "is_feature": false,
-    "is_security": false,
-    "is_good_first_issue": false,
-    "is_help_wanted": false
-  },
-  {
     "id": 6327595840,
     "repo": "strawberry-graphql/strawberry-django",
     "ecosystem": "django",
