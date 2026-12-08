@@ -230,7 +230,7 @@
       "bug"
     ],
     "body_preview": "### Description  When a raster dataset is uploaded, the files are first copied into a staging folder `MEDIA_ROOT/tmpXXXX/` (e.g. `/mnt/volumes/statics/uploaded/tmpXXXX/`) and then copied into the assets folder.  But after successful upload file in `MEDIA_ROOT/tmpXXXX/` stills exists and not removed.  **Steps to reproduce** 1. Upload a GeoTIFF as a dataset. 2. Wait until the upload finishes success...",
-    "is_new": true,
+    "is_new": false,
     "priority": "high",
     "is_bug": true,
     "is_feature": false,

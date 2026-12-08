@@ -718,7 +718,7 @@
       "Python"
     ],
     "body_preview": "New code should not introduce any attribute names not defined in sentry-conventions.",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
