@@ -195,7 +195,7 @@
     "comments": 0,
     "labels": [],
     "body_preview": "`upload/0054_document_migration.py` is meant to assign the document handler to the documents that existed before #14503. It obtains the handler with `orchestrator.load_handler_by_id(\"document\")`, but the id of `DocumentFileHandler` is `\"doc\"`, so the lookup returns `None` and the migration exits without creating any row.  The effect is that legacy documents have no `ResourceHandlerInfo`, so `PUT /...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
@@ -226,7 +226,7 @@
       "5.1.x"
     ],
     "body_preview": "**Is your feature request related to a problem? Please describe.** A clear and concise description of what the problem is. Ex. I'm always frustrated when [...] We would like to have schema.org as a output metadata schema for our geonode instance. Handled like the other schemas (dublin core, iso ...)  **Describe the solution you'd like** @pvgenuchten and I have discussed potential implementation pa...",
-    "is_new": true,
+    "is_new": false,
     "priority": "medium",
     "is_bug": false,
     "is_feature": true,

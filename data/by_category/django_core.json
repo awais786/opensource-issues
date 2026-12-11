@@ -369,7 +369,7 @@
       "enhancement"
     ],
     "body_preview": "In order to help protect the project from AI bots, wish to implement similar controls as to django/django.  django/django has the following limits currently:  * Users can only be assigned to 3 open accepted tickets at once (unless they created the ticket, then they have first dibs). Users within official Django teams (such as Fellows) are exempt from this rule * Folks can only open 1 PR per 6 mont...",
-    "is_new": true,
+    "is_new": false,
     "priority": "medium",
     "is_bug": false,
     "is_feature": true,

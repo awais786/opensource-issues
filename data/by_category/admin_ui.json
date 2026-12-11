@@ -12,8 +12,8 @@
     "author": "tim-schilling",
     "author_avatar": "https://avatars.githubusercontent.com/u/1281215?v=4",
     "created_at": "2026-12-01T14:59:00Z",
-    "updated_at": "2026-12-01T15:08:40Z",
-    "comments": 1,
+    "updated_at": "2026-12-11T22:34:23Z",
+    "comments": 3,
     "labels": [
       "Feature"
     ],
@@ -39,8 +39,8 @@
     "author": "selinarajk",
     "author_avatar": "https://avatars.githubusercontent.com/u/282394178?v=4",
     "created_at": "2026-11-23T07:59:35Z",
-    "updated_at": "2026-12-03T11:59:24Z",
-    "comments": 3,
+    "updated_at": "2026-12-11T14:48:04Z",
+    "comments": 6,
     "labels": [
       "Documentation",
       "Djangonaut Space :rocket:"
@@ -107,31 +107,6 @@
     "priority": "medium",
     "is_bug": false,
     "is_feature": true,
-    "is_security": false,
-    "is_good_first_issue": false,
-    "is_help_wanted": false
-  },
-  {
-    "id": 6907686573,
-    "repo": "sehmaschine/django-grappelli",
-    "ecosystem": "django",
-    "ecosystem_label": "Django",
-    "category": "admin_ui",
-    "category_label": "Admin & UI",
-    "number": 1094,
-    "title": "Possible UX regression in 5.0.1 as a result of #1087",
-    "url": "https://github.com/sehmaschine/django-grappelli/issues/1094",
-    "author": "jasperlooman",
-    "author_avatar": "https://avatars.githubusercontent.com/u/292929819?v=4",
-    "created_at": "2026-12-09T22:55:53Z",
-    "updated_at": "2026-12-10T19:27:26Z",
-    "comments": 3,
-    "labels": [],
-    "body_preview": "Hi there, thanks for your package!  In 5.0.1, issue #1087 was fixed, but this resulted in a UX issue.  Guidline checklist: 1. VERSIONS: Grappelli 5.0.1, Django 6.1.3 (`django-grappelli==5.0.1`, `Django==6.1.3`) 2. STATICFILES: OK 3. JAVASCRIPTS: OK 4. CUSTOMIZATIONS: NONE, (no htmx template modifications for this app)  Priority lower, as there is an obvious UX workaround by clearing the search fil...",
-    "is_new": true,
-    "priority": "low",
-    "is_bug": false,
-    "is_feature": false,
     "is_security": false,
     "is_good_first_issue": false,
     "is_help_wanted": false
