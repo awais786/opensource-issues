@@ -1,5 +1,33 @@
 [
   {
+    "id": 6955696042,
+    "repo": "pypa/pip",
+    "ecosystem": "python",
+    "ecosystem_label": "Python",
+    "category": "py_packaging",
+    "category_label": "Packaging & Build",
+    "number": 14504,
+    "title": "Pass \"--\" before positional args in KeyRingCliProvider",
+    "url": "https://github.com/pypa/pip/issues/14504",
+    "author": "JonathanCollado",
+    "author_avatar": "https://avatars.githubusercontent.com/u/138533877?v=4",
+    "created_at": "2026-12-11T22:46:47Z",
+    "updated_at": "2026-12-11T22:51:30Z",
+    "comments": 0,
+    "labels": [
+      "type: bug",
+      "C: keyring"
+    ],
+    "body_preview": "Reported this to PSRT first and @notatallshaw suggested opening it as a regular security hardening issue.  `KeyRingCliProvider._get_creds()` and `_set_password()` in `src/pip/_internal/network/auth.py` invoke the external `keyring` CLI without a `--` end-of-options separator before `service_name` and `username`. When pip follows a redirect to a URL with a percent-encoded username starting with `-`...",
+    "is_new": true,
+    "priority": "high",
+    "is_bug": true,
+    "is_feature": false,
+    "is_security": false,
+    "is_good_first_issue": false,
+    "is_help_wanted": false
+  },
+  {
     "id": 6929037596,
     "repo": "pypa/pip",
     "ecosystem": "python",
@@ -234,33 +262,6 @@
     "is_help_wanted": false
   },
   {
-    "id": 6552041534,
-    "repo": "pypa/pip",
-    "ecosystem": "python",
-    "ecosystem_label": "Python",
-    "category": "py_packaging",
-    "category_label": "Packaging & Build",
-    "number": 14452,
-    "title": "--trusted-host TLS exception is inherited by redirect targets whose URL userinfo string-matches the trusted host",
-    "url": "https://github.com/pypa/pip/issues/14452",
-    "author": "skylersemailaddress-debug",
-    "author_avatar": "https://avatars.githubusercontent.com/u/248289947?v=4",
-    "created_at": "2026-11-23T04:06:50Z",
-    "updated_at": "2026-11-23T04:12:40Z",
-    "comments": 1,
-    "labels": [
-      "type: bug"
-    ],
-    "body_preview": "### Description  `PipSession` mounts the TLS-verification-disabling trusted-host adapter by URL string prefix. Redirect handling passes the `Location` URL to adapter selection verbatim (userinfo intact), so a URL of the form      https://<trusted-host>:<port>@<any-host>/...  string-matches the trusted host's mount prefix while its real host is `<any-host>`. The request to `<any-host>` is therefore...",
-    "is_new": false,
-    "priority": "high",
-    "is_bug": true,
-    "is_feature": false,
-    "is_security": false,
-    "is_good_first_issue": false,
-    "is_help_wanted": false
-  },
-  {
     "id": 6891378265,
     "repo": "pypa/setuptools",
     "ecosystem": "python",
@@ -482,8 +483,8 @@
     "author": "rossburton",
     "author_avatar": "https://avatars.githubusercontent.com/u/32394?v=4",
     "created_at": "2026-11-26T15:03:04Z",
-    "updated_at": "2026-12-03T14:45:10Z",
-    "comments": 2,
+    "updated_at": "2026-12-12T09:23:29Z",
+    "comments": 3,
     "labels": [
       "enhancement"
     ],
