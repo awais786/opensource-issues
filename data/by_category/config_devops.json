@@ -754,6 +754,35 @@
     "is_help_wanted": false
   },
   {
+    "id": 6979869542,
+    "repo": "getsentry/sentry-python",
+    "ecosystem": "django",
+    "ecosystem_label": "Django",
+    "category": "config_devops",
+    "category_label": "Config & DevOps",
+    "number": 8499,
+    "title": "AI integrations record None as the string \"None\" in span attributes",
+    "url": "https://github.com/getsentry/sentry-python/issues/8499",
+    "author": "Aureliolo",
+    "author_avatar": "https://avatars.githubusercontent.com/u/19254254?v=4",
+    "created_at": "2026-12-13T11:42:31Z",
+    "updated_at": "2026-12-13T11:43:04Z",
+    "comments": 1,
+    "labels": [
+      "Python",
+      "Bug",
+      "Spans"
+    ],
+    "body_preview": "### How do you use Sentry?  Sentry Saas (sentry.io)  ### Version  3.1.0 (also on master, 5f9ef552f, and on 2.78.0)  ### Steps to Reproduce  1. Install sentry_sdk 3.1.0, openai 3.68.0 and httpx 0.29.0 on Python 3.13.12. 2. Run this script. It mocks a chat completion that returns one tool call and no content:      import json     import httpx     import sentry_sdk     from openai import OpenAI     f...",
+    "is_new": true,
+    "priority": "high",
+    "is_bug": true,
+    "is_feature": false,
+    "is_security": false,
+    "is_good_first_issue": false,
+    "is_help_wanted": false
+  },
+  {
     "id": 6963806468,
     "repo": "getsentry/sentry-python",
     "ecosystem": "django",

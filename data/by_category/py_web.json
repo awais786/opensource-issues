@@ -245,7 +245,7 @@
       "parsing"
     ],
     "body_preview": "For required variadics:    | Situation                                                               | Expected behavior | argparse behavior                                                                                                                                                                                                 | |----------------------------------------------------------------...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
@@ -272,7 +272,7 @@
       "docs"
     ],
     "body_preview": "- explain why optional arguments before required variadatics are disallowed due to ambiguous parsing  - explain and warn about optional arguments before optional variadatics, and that they should be used sparingly",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
