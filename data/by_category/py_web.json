@@ -12,7 +12,7 @@
     "author": "bcmills",
     "author_avatar": "https://avatars.githubusercontent.com/u/5200974?v=4",
     "created_at": "2026-12-11T17:40:37Z",
-    "updated_at": "2026-12-12T14:45:54Z",
+    "updated_at": "2026-12-14T21:20:10Z",
     "comments": 0,
     "labels": [],
     "body_preview": "Under certain circumstances, `werkzeug.wsgi.get_input_stream()` can return an `IO` that doesn't raise `werkzeug.exceptions.ClientDisconnected` in case of connection errors. That then causes Flask to misreport the outcome of the request as an internal error rather than a client disconnect.  Specifically: if the WSGI server sets `wsgi.input_terminated` (as Gunicorn does today for chunked transfers)...",
@@ -266,7 +266,7 @@
     "author": "Rowlando13",
     "author_avatar": "https://avatars.githubusercontent.com/u/67291205?v=4",
     "created_at": "2026-12-06T08:52:09Z",
-    "updated_at": "2026-12-10T14:12:35Z",
+    "updated_at": "2026-12-14T21:25:00Z",
     "comments": 0,
     "labels": [
       "docs"
