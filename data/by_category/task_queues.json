@@ -1,5 +1,33 @@
 [
   {
+    "id": 7074688882,
+    "repo": "celery/celery",
+    "ecosystem": "django",
+    "ecosystem_label": "Django",
+    "category": "task_queues",
+    "category_label": "Task Queues & Async",
+    "number": 11266,
+    "title": "endless schedules when using crontab during DST transition",
+    "url": "https://github.com/celery/celery/issues/11266",
+    "author": "cziebuhr",
+    "author_avatar": "https://avatars.githubusercontent.com/u/6673378?v=4",
+    "created_at": "2026-12-17T09:52:06Z",
+    "updated_at": "2026-12-17T10:14:02Z",
+    "comments": 3,
+    "labels": [
+      "Issue Type: Bug Report",
+      "Issue Type: Regression"
+    ],
+    "body_preview": "<!-- Please fill this template entirely and do not erase parts of it. We reserve the right to close without a response bug reports which are incomplete. --> # Checklist <!-- To check an item on the list replace [ ] with [x]. --> - [x] I have verified that the issue exists against the `main` branch of Celery. - [ ] This has already been asked to the [discussions forum](https://github.com/celery/cel...",
+    "is_new": true,
+    "priority": "high",
+    "is_bug": true,
+    "is_feature": false,
+    "is_security": false,
+    "is_good_first_issue": false,
+    "is_help_wanted": false
+  },
+  {
     "id": 7054487445,
     "repo": "celery/celery",
     "ecosystem": "django",
@@ -65,8 +93,8 @@
     "author": "sahaSubho",
     "author_avatar": "https://avatars.githubusercontent.com/u/145781639?v=4",
     "created_at": "2026-12-15T06:23:49Z",
-    "updated_at": "2026-12-15T06:23:49Z",
-    "comments": 0,
+    "updated_at": "2026-12-17T10:08:24Z",
+    "comments": 1,
     "labels": [],
     "body_preview": "GitHub shows Celery's licence as \"Other\" instead of BSD-3-Clause. You can see it in the repo sidebar, and the API gives the same thing (`gh api repos/celery/celery --jq .license.spdx_id` returns `NOASSERTION`).  The reason is the extra text in LICENSE around the BSD text: the intro paragraph, the \"Documentation License\" section and the \"Footnotes\" section. GitHub uses licensee to detect the licenc...",
     "is_new": true,
@@ -304,8 +332,8 @@
     "author": "alimony",
     "author_avatar": "https://avatars.githubusercontent.com/u/331091?v=4",
     "created_at": "2026-12-14T17:10:51Z",
-    "updated_at": "2026-12-15T15:14:36Z",
-    "comments": 2,
+    "updated_at": "2026-12-16T22:31:52Z",
+    "comments": 3,
     "labels": [
       "regression"
     ],

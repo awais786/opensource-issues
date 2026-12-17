@@ -143,7 +143,7 @@
       "5.1.x"
     ],
     "body_preview": "A user who is not the owner but has manage permissions on an unadvertised resource can open it, but saving it fails with 404  Map viewers are always created with `advertised=False`, so every non-owner manager hits this when saving a viewer.  ### Steps to reproduce 1. As user A, create a map viewer (Map \u2192 Edit \u2192 Add viewer) and save it. 2. Give user B edit or manage permissions on the viewer. 3. As...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
