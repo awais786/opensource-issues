@@ -74,7 +74,7 @@
       "RTK-Query"
     ],
     "body_preview": "The \"Customizing queries\" docs show a `baseQueryWithReauth` wrapper that uses a mutex (`async-mutex`) so that several queries failing with 401 at the same time only trigger a single call to `/refreshToken`, while the others wait for the mutex to unlock. Is the mutex needed because RTK Query runs each query's `baseQuery` independently, with no deduping of identical in-flight requests? And is there...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
