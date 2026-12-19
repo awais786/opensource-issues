@@ -729,6 +729,35 @@
     "is_help_wanted": false
   },
   {
+    "id": 7117321665,
+    "repo": "getsentry/sentry-python",
+    "ecosystem": "django",
+    "ecosystem_label": "Django",
+    "category": "config_devops",
+    "category_label": "Config & DevOps",
+    "number": 8585,
+    "title": "Client reports that fail to send are counted as lost errors",
+    "url": "https://github.com/getsentry/sentry-python/issues/8585",
+    "author": "daveisfera",
+    "author_avatar": "https://avatars.githubusercontent.com/u/1686193?v=4",
+    "created_at": "2026-12-19T05:50:44Z",
+    "updated_at": "2026-12-19T05:51:16Z",
+    "comments": 1,
+    "labels": [
+      "Waiting for: Product Owner",
+      "Bug",
+      "Client Reports"
+    ],
+    "body_preview": "### How do you use Sentry?  Sentry Saas (sentry.io)  ### Version  3.1.0 (also reproduced on `master` at 50e96549)  ### Steps to Reproduce  No error is captured here. One client report fails to send:  ```python import threading from http.server import BaseHTTPRequestHandler, HTTPServer  import sentry_sdk  fail = True   class FakeSentry(BaseHTTPRequestHandler):     def do_POST(self):         body =...",
+    "is_new": true,
+    "priority": "high",
+    "is_bug": true,
+    "is_feature": false,
+    "is_security": false,
+    "is_good_first_issue": false,
+    "is_help_wanted": false
+  },
+  {
     "id": 7087499858,
     "repo": "getsentry/sentry-python",
     "ecosystem": "django",
@@ -1009,7 +1038,7 @@
       "Spans"
     ],
     "body_preview": "### How do you use Sentry?  Sentry SaaS (sentry.io)  ### Version  sentry-sdk 3.1.0, openai-agents 0.27  ### Steps to Reproduce  1. An agent with two function tools and `parallel_tool_calls=True`. 2. The model returns two tool calls in one turn: `set_light` with invalid arguments, and `get_state` with `{}`. 3. `set_light` fails validation, so the Agents SDK calls `attach_error_to_current_span`. `g...",
-    "is_new": true,
+    "is_new": false,
     "priority": "high",
     "is_bug": true,
     "is_feature": false,
@@ -1039,7 +1068,7 @@
       "Spans"
     ],
     "body_preview": "### How do you use Sentry?  Sentry SaaS (sentry.io)  ### Version  sentry-sdk 3.1.0 (also on `master` as of 2026-12-11), openai 3.66.0  ### Steps to Reproduce  Call any OpenAI-compatible endpoint through `openai.chat.completions.create` with tracing on. OpenRouter shown here, since it is how most people run open-weight models:  ```python client = OpenAI(base_url=\"https://openrouter.ai/api/v1\", api...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
