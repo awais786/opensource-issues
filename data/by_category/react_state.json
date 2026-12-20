@@ -96,7 +96,7 @@
       "RTK-Query"
     ],
     "body_preview": "Backfilling earlier records into a sorted store moves the existing array contents on every insertion. Binary search finds the right spot quickly, but the repeated shifts still add up.\r \r Create an entity adapter sorted by a numeric rank. Start with ranks 45,000 through 89,999, then call `addMany()` with ranks 0 through 44,999. This comes up when loading older records into an existing sorted list....",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
