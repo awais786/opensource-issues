@@ -352,6 +352,35 @@
     "is_help_wanted": false
   },
   {
+    "id": 7178691753,
+    "repo": "actix/actix-web",
+    "ecosystem": "rust",
+    "ecosystem_label": "Rust",
+    "category": "rust_async",
+    "category_label": "Async & Web",
+    "number": 4619,
+    "title": "Compress: missing Vary on 304 and shared strong ETag across encodings",
+    "url": "https://github.com/actix/actix-web/issues/4619",
+    "author": "Sruhvx-jpg",
+    "author_avatar": "https://avatars.githubusercontent.com/u/275719829?v=4",
+    "created_at": "2026-12-22T08:13:39Z",
+    "updated_at": "2026-12-22T08:38:42Z",
+    "comments": 1,
+    "labels": [
+      "help-wanted",
+      "C-http",
+      "C-web"
+    ],
+    "body_preview": "## Expected Behavior  1. `304 Not Modified` responses behind `middleware::Compress` include `Vary: accept-encoding` whenever the matching `200 OK` response would include it (RFC 9110 \u00a715.4.5, `MUST`):  > \"The server generating a 304 response MUST generate any of the following header fields that would have been sent in a 200 (OK) response to the same request: > > * Content-Location, Date, ETag, and...",
+    "is_new": true,
+    "priority": "low",
+    "is_bug": false,
+    "is_feature": false,
+    "is_security": false,
+    "is_good_first_issue": false,
+    "is_help_wanted": true
+  },
+  {
     "id": 7104815046,
     "repo": "actix/actix-web",
     "ecosystem": "rust",
@@ -420,8 +449,8 @@
     "author": "robjtede",
     "author_avatar": "https://avatars.githubusercontent.com/u/3316789?v=4",
     "created_at": "2026-12-18T12:19:26Z",
-    "updated_at": "2026-12-19T19:41:02Z",
-    "comments": 1,
+    "updated_at": "2026-12-22T12:09:43Z",
+    "comments": 3,
     "labels": [
       "C-http",
       "C-web",
@@ -449,8 +478,8 @@
     "author": "robjtede",
     "author_avatar": "https://avatars.githubusercontent.com/u/3316789?v=4",
     "created_at": "2026-12-17T06:18:27Z",
-    "updated_at": "2026-12-20T08:50:43Z",
-    "comments": 9,
+    "updated_at": "2026-12-22T12:12:24Z",
+    "comments": 10,
     "labels": [
       "needs-design"
     ],
