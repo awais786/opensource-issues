@@ -253,35 +253,6 @@
     "is_help_wanted": false
   },
   {
-    "id": 6547298907,
-    "repo": "django/djangoproject.com",
-    "ecosystem": "django",
-    "ecosystem_label": "Django",
-    "category": "django_core",
-    "category_label": "Django Core",
-    "number": 2978,
-    "title": "Clean up dead and outdated links on the Local Django Communities page",
-    "url": "https://github.com/django/djangoproject.com/issues/2978",
-    "author": "jcjudkins",
-    "author_avatar": "https://avatars.githubusercontent.com/u/34417573?v=4",
-    "created_at": "2026-11-22T20:20:35Z",
-    "updated_at": "2026-11-22T21:50:32Z",
-    "comments": 0,
-    "labels": [
-      "content",
-      "low priority",
-      "accepted"
-    ],
-    "body_preview": "I went through every listing on /community/local/ and found 8 Meetup groups that no longer exist (7 to remove, 1 to fix), one community site that returns a 404, and a few links that have moved or point to the wrong place. These listings live in the LocalDjangoCommunity admin, so the fixes below need someone with admin access.  Heads up: Meetup returns HTTP 200 with a \"Group not found\" page for del...",
-    "is_new": false,
-    "priority": "low",
-    "is_bug": false,
-    "is_feature": false,
-    "is_security": false,
-    "is_good_first_issue": false,
-    "is_help_wanted": false
-  },
-  {
     "id": 6080849276,
     "repo": "django/deps",
     "ecosystem": "django",

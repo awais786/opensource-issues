@@ -166,7 +166,7 @@
     "comments": 0,
     "labels": [],
     "body_preview": "## Description  Since December 2, 2026 GitHub blocks `pull_request_target` on public repositories unless an Actions policy allows it. Our `backport.yml` runs on `pull_request_target`, so it no longer starts:  ``` GitHub restricts `pull_request_target` on public repositories by default. To allow the event trigger, configure an Actions policy. Learn more: https://gh.io/securely-using-pull_request_ta...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
