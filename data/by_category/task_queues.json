@@ -1,23 +1,23 @@
 [
   {
-    "id": 7245734539,
+    "id": 7248448177,
     "repo": "celery/celery",
     "ecosystem": "django",
     "ecosystem_label": "Django",
     "category": "task_queues",
     "category_label": "Task Queues & Async",
-    "number": 11310,
-    "title": "security(arangodb): default verify=True instead of verify=False for TLS connections",
-    "url": "https://github.com/celery/celery/issues/11310",
-    "author": "kushigaur3103-svg",
-    "author_avatar": "https://avatars.githubusercontent.com/u/279070138?v=4",
-    "created_at": "2026-12-24T12:21:48Z",
-    "updated_at": "2026-12-24T12:21:48Z",
-    "comments": 0,
+    "number": 11311,
+    "title": "Prefork pool ignores time_limit passed to apply_async when it is lower than soft_time_limit",
+    "url": "https://github.com/celery/celery/issues/11311",
+    "author": "gurobokum",
+    "author_avatar": "https://avatars.githubusercontent.com/u/601863?v=4",
+    "created_at": "2026-12-24T14:31:45Z",
+    "updated_at": "2026-12-24T15:16:02Z",
+    "comments": 2,
     "labels": [
       "Issue Type: Bug Report"
     ],
-    "body_preview": "Hi maintainers,  While scanning this repository with TimeCodeSecurity (`timecs v5.2.5`), I noticed that the ArangoDB result backend defaults to disabling TLS certificate verification:  - File: `celery/backends/arangodb.py` - Line 48:   ```python   http_protocol = 'http'   verify = False Line 104-107:  Python self._connection = py_arango_connection.Connection(     arangoURL=self.arangodb_url, usern...",
+    "body_preview": "# Checklist  - [x] I have verified that the issue exists against the `main` branch of Celery. - [ ] This has already been asked to the [discussions forum](https://github.com/celery/celery/discussions) first. - [ ] I have read the relevant section in the   [contribution guide](https://docs.celeryq.dev/en/main/contributing.html#other-bugs)   on reporting bugs. - [x] I have checked the [issues list](...",
     "is_new": true,
     "priority": "high",
     "is_bug": true,
@@ -39,8 +39,8 @@
     "author": "Lazypilottt",
     "author_avatar": "https://avatars.githubusercontent.com/u/59143382?v=4",
     "created_at": "2026-12-23T20:23:48Z",
-    "updated_at": "2026-12-24T07:23:31Z",
-    "comments": 2,
+    "updated_at": "2026-12-25T01:02:24Z",
+    "comments": 3,
     "labels": [
       "Issue Type: Bug Report",
       "Issue Type: Regression"
@@ -202,7 +202,7 @@
       "Issue Type: Bug Report"
     ],
     "body_preview": "I was going through `celery/schedules.py` and noticed a small inconsistency in `crontab.__init__`.  The constructor uses `cronfield()` to normalize the original fields, and `cronfield()` explicitly handles `None` by converting it to `'*'`. However, when expanding the fields, it still passes the original arguments to `_expand_cronspec()` instead of using the normalized values.  Because of this, so...",
-    "is_new": true,
+    "is_new": false,
     "priority": "high",
     "is_bug": true,
     "is_feature": false,
@@ -229,7 +229,7 @@
       "Issue Type: Enhancement"
     ],
     "body_preview": "<!-- Please fill this template entirely and do not erase parts of it. We reserve the right to close without a response enhancement requests which are incomplete. --> # Checklist  - [x] I have checked the [issues list](https://github.com/celery/celery/issues?q=is%3Aissue+label%3A%22Issue+Type%3A+Enhancement%22+-label%3A%22Category%3A+Documentation%22)   for similar or identical enhancement to an ex...",
-    "is_new": true,
+    "is_new": false,
     "priority": "medium",
     "is_bug": false,
     "is_feature": true,

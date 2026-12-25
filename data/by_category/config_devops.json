@@ -796,8 +796,8 @@
     "author": "harsha31bs07-blip",
     "author_avatar": "https://avatars.githubusercontent.com/u/237203088?v=4",
     "created_at": "2026-12-23T11:45:52Z",
-    "updated_at": "2026-12-24T11:19:14Z",
-    "comments": 2,
+    "updated_at": "2026-12-24T13:06:00Z",
+    "comments": 3,
     "labels": [
       "Waiting for: Product Owner",
       "Python",
@@ -1068,7 +1068,7 @@
       "Traces"
     ],
     "body_preview": "Hi! In a worker or script (no web framework integration), every root span started with `sentry_sdk.start_span` lands in the same trace, because the propagation context lives on the scope for the life of the process. For agent workloads this means unrelated conversations are merged: in my case 320 conversations across 4 worker processes produced 4 traces.  **Repro (`sentry-sdk==3.1.0`, Python 3.13)...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,

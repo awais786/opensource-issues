@@ -141,7 +141,7 @@
     "comments": 0,
     "labels": [],
     "body_preview": "**Is your feature request related to a problem? Please describe.** When GeoNode calls external APIs directly from the browser, API keys included in request URLs or client-side code can be exposed. This makes it difficult to use key-protected services securely.  **Describe the solution you'd like** Add a reusable server-side API proxy that forwards requests to external services and supplies credent...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
