@@ -112,10 +112,10 @@
     "author": "Rowlando13",
     "author_avatar": "https://avatars.githubusercontent.com/u/67291205?v=4",
     "created_at": "2026-12-10T00:45:27Z",
-    "updated_at": "2026-12-25T08:38:53Z",
+    "updated_at": "2026-12-25T21:12:09Z",
     "comments": 10,
     "labels": [],
-    "body_preview": "- [ ] delete the old `parser-rewrite-1` branch - [x] https://github.com/pallets/click/pull/3929 - [ ] https://github.com/pallets/click/pull/3940 - [x] https://github.com/pallets/click/pull/3936 - [ ] https://github.com/pallets/click/pull/3941",
+    "body_preview": "- [ ] delete the old `parser-rewrite-1` branch - [x] https://github.com/pallets/click/pull/3929 - [ ] https://github.com/pallets/click/pull/3940 - [x] https://github.com/pallets/click/pull/3936 - [x] https://github.com/pallets/click/pull/3941",
     "is_new": false,
     "priority": "low",
     "is_bug": false,
@@ -164,8 +164,8 @@
     "author": "Rowlando13",
     "author_avatar": "https://avatars.githubusercontent.com/u/67291205?v=4",
     "created_at": "2026-12-06T08:52:09Z",
-    "updated_at": "2026-12-25T08:29:04Z",
-    "comments": 1,
+    "updated_at": "2026-12-25T15:18:28Z",
+    "comments": 0,
     "labels": [
       "docs"
     ],

@@ -483,7 +483,7 @@
     "comments": 2,
     "labels": [],
     "body_preview": "## Description  A CSP error is triggered from the bundle.toolbar.min.js.   ## Steps to reproduce  - install django-csp - Go to a page with the toolbar - in the console an error will show. triggered from: bundle.toolbar.min.js:2367:17  ## Expected behaviour  No CSP error  ## Actual behaviour  A CSP error. The bundled jquery, which triggers this is version 1.11.3.  https://github.com/django-cms/djan...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,

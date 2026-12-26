@@ -68,7 +68,7 @@
     "comments": 4,
     "labels": [],
     "body_preview": "After seeing @varunkasyap's success migrating Django's selenium tests to playwright, I think we should do the same here. I use playwright a ton personally and have found it actually nice to use. Nor do I have to figure out how to get the geckodriver installed on a new machine.  There's a plugin for the accessibility checks (https://github.com/pamelafox/axe-playwright-python), and I would love to s...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
