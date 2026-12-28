@@ -1,5 +1,32 @@
 [
   {
+    "id": 7326141798,
+    "repo": "graphql-python/graphene-django",
+    "ecosystem": "django",
+    "ecosystem_label": "Django",
+    "category": "graphql",
+    "category_label": "GraphQL",
+    "number": 1568,
+    "title": "convert_choices_to_enum is ignored on the second DjangoObjectType for the same model (first conversion wins)",
+    "url": "https://github.com/graphql-python/graphene-django/issues/1568",
+    "author": "pawanriko",
+    "author_avatar": "https://avatars.githubusercontent.com/u/264950038?v=4",
+    "created_at": "2026-12-28T07:12:17Z",
+    "updated_at": "2026-12-28T07:12:17Z",
+    "comments": 0,
+    "labels": [
+      "\ud83d\udc1bbug"
+    ],
+    "body_preview": "**What is the current behavior?**  Found while reviewing the choice-field conversion code; verified with the reproduction below against main (`0e6ef22`, graphene-django 3.2.3).  When two `DjangoObjectType`s for the same model use different `Meta.convert_choices_to_enum` settings, the second type silently inherits the first type's conversion for choice fields. The resulting schema depends on class...",
+    "is_new": true,
+    "priority": "high",
+    "is_bug": true,
+    "is_feature": false,
+    "is_security": false,
+    "is_good_first_issue": false,
+    "is_help_wanted": false
+  },
+  {
     "id": 6327595840,
     "repo": "strawberry-graphql/strawberry-django",
     "ecosystem": "django",
