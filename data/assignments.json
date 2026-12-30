@@ -4238,5 +4238,57 @@
     "taiga_us_url": null,
     "priority": "low",
     "category": "rest_api"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/164979",
+    "repo": "python/cpython",
+    "number": 164979,
+    "title": "_hashopenssl leaves stale errors on the OpenSSL error queue (raise_unsupported_algorithm_impl) and test_poplib tearDown leaks server thread on SSLError",
+    "assignee": "awais786",
+    "assignee_name": "Awais",
+    "status": "assigned",
+    "assigned_at": "2026-12-30T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/python/mypy/issues/22775",
+    "repo": "python/mypy",
+    "number": 22775,
+    "title": "dmypy says `Success` although a new file has a syntax error, if another file was deleted",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2026-12-30T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165017",
+    "repo": "python/cpython",
+    "number": 165017,
+    "title": "Remove `tabnanny` from IDLE",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2026-12-30T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "medium",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/pallets/click/issues/3915",
+    "repo": "pallets/click",
+    "number": 3915,
+    "title": "PowerShell completion mangles Windows paths: arguments are split with POSIX rules",
+    "assignee": "aznszn",
+    "assignee_name": "Azan",
+    "status": "assigned",
+    "assigned_at": "2026-12-30T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "low",
+    "category": "py_web"
   }
 ]
