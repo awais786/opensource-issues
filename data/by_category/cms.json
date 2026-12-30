@@ -167,7 +167,7 @@
       "component:API"
     ],
     "body_preview": "### Details  The generated OpenAPI schema for the Wagtail v3 API preview gives `GET /pages/` the summary \u201cList pages\u201d but omits the operation description and the query parameter descriptions. A reader can see the parameter types, but has to look elsewhere to learn, for example, whether `ancestor_of` takes a page ID or a path, or how to combine full-text search with a locale filter.  To verify, ope...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,

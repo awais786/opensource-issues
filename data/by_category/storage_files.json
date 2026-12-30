@@ -48,5 +48,30 @@
     "is_security": false,
     "is_good_first_issue": false,
     "is_help_wanted": false
+  },
+  {
+    "id": 7380849335,
+    "repo": "matthewwithanm/django-imagekit",
+    "ecosystem": "django",
+    "ecosystem_label": "Django",
+    "category": "storage_files",
+    "category_label": "Storage & Files",
+    "number": 599,
+    "title": "source_saved signal fires when saving a fetched instance whose image did not change",
+    "url": "https://github.com/matthewwithanm/django-imagekit/issues/599",
+    "author": "pawanriko",
+    "author_avatar": "https://avatars.githubusercontent.com/u/264950038?v=4",
+    "created_at": "2026-12-30T08:38:54Z",
+    "updated_at": "2026-12-30T08:38:54Z",
+    "comments": 0,
+    "labels": [],
+    "body_preview": "While reviewing `imagekit/specs/sourcegroups.py` I noticed `ModelSignalRouter.post_init_receiver` stores `hash(file_field)` where `file_field` is the model Field object taken from `instance._meta.local_fields`, but `update_source_hashes()` (called from the post_save receiver) stores `hash(getattr(instance, attname))` \u2014 the hash of the FieldFile. Those two hashes never match, so the first `save()`...",
+    "is_new": true,
+    "priority": "low",
+    "is_bug": false,
+    "is_feature": false,
+    "is_security": false,
+    "is_good_first_issue": false,
+    "is_help_wanted": false
   }
 ]
