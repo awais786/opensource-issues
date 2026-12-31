@@ -4290,5 +4290,83 @@
     "taiga_us_url": null,
     "priority": "low",
     "category": "py_web"
+  },
+  {
+    "url": "https://github.com/jazzband/django-two-factor-auth/issues/822",
+    "repo": "jazzband/django-two-factor-auth",
+    "number": 822,
+    "title": "BUG: `default_device` can be told to fetch unconfirmed devices",
+    "assignee": "awais786",
+    "assignee_name": "Awais",
+    "status": "assigned",
+    "assigned_at": "2026-12-31T04:01:03Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "auth_security"
+  },
+  {
+    "url": "https://github.com/run-llama/llama_index/issues/25231",
+    "repo": "run-llama/llama_index",
+    "number": 25231,
+    "title": "ArxivToolSpec uses deprecated `Search.results()`; switch to `arxiv.Client().results()`",
+    "assignee": "jawad-khan",
+    "assignee_name": "Jawad",
+    "status": "assigned",
+    "assigned_at": "2026-12-31T04:01:03Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "ai_skills"
+  },
+  {
+    "url": "https://github.com/BerriAI/litellm/issues/62539",
+    "repo": "BerriAI/litellm",
+    "number": 62539,
+    "title": "[Bug]: Messages-to-Chat bridge sends strict: true for schemas OpenAI rejects and ignores strict: false",
+    "assignee": "jawad-khan",
+    "assignee_name": "Jawad",
+    "status": "assigned",
+    "assigned_at": "2026-12-31T04:01:03Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "ai_skills"
+  },
+  {
+    "url": "https://github.com/python/mypy/issues/22784",
+    "repo": "python/mypy",
+    "number": 22784,
+    "title": "dmypy doesn't notice a new file in a folder without `__init__.py`",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2026-12-31T04:01:03Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165100",
+    "repo": "python/cpython",
+    "number": 165100,
+    "title": "Pure Python lru_cache returning None after failed eviction.",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2026-12-31T04:01:03Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/pallets/flask/issues/6207",
+    "repo": "pallets/flask",
+    "number": 6207,
+    "title": "Maintain a readline history file for the flask shell",
+    "assignee": "aznszn",
+    "assignee_name": "Azan",
+    "status": "assigned",
+    "assigned_at": "2026-12-31T04:01:03Z",
+    "taiga_us_url": null,
+    "priority": "low",
+    "category": "py_web"
   }
 ]
