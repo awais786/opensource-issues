@@ -119,7 +119,7 @@
       "triage"
     ],
     "body_preview": "### What are you trying to achieve?  **Summary:** When the channel setting `includeDraftOrderInVoucherUsage` is disabled (the default), the `draftOrderComplete` action does not check any voucher conditions. The description for this setting mentions only the usage count.  **Impact:** A user can unknowingly apply a voucher to an order even when the conditions are not met. The new dashboard does not...",
-    "is_new": true,
+    "is_new": false,
     "priority": "high",
     "is_bug": true,
     "is_feature": false,
