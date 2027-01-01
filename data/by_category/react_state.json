@@ -176,7 +176,7 @@
       "RTKQ-Codegen"
     ],
     "body_preview": "With `outputRegexConstants: true`, a schema property like this:  ```yaml name:   type: string   pattern: \"^[\\\\p{L} '-]+$\" ```  generates  ```ts export const userNamePattern = /^[\\p{L} '-]+$/ ```  `\\p{L}` only means \"any letter\" when the regex has the `u` flag. Without it, the constant matches the characters `p`, `{`, `L` and `}`, so `userNamePattern.test('Jos\u00e9')` is `false` and a form that uses th...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
@@ -203,7 +203,7 @@
       "RTK-Codemods"
     ],
     "body_preview": "`createSliceBuilder` and `createReducerBuilder` drop a reducer without a warning when its value is a function call, a cast, a conditional or a spread. This is the same kind of problem as #2880, which was fixed for identifiers and member expressions.  ```ts extraReducers: {   ...sharedReducers,   [fetchUser.fulfilled]: withLoading((state, action) => {     state.user = action.payload   }),   [logout...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,

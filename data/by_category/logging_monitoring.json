@@ -12,7 +12,7 @@
     "author": "albertyw",
     "author_avatar": "https://avatars.githubusercontent.com/u/3151040?v=4",
     "created_at": "2026-12-30T23:52:36Z",
-    "updated_at": "2026-12-30T23:52:36Z",
+    "updated_at": "2027-01-01T08:44:50Z",
     "comments": 0,
     "labels": [],
     "body_preview": "Profiling a block of code with `start_line` and `end_line` in `SILKY_DYNAMIC_PROFILING` works for the first request. Every later request that Silk intercepts fails with `OSError: could not get source code`.  **To reproduce**  1. Add a line-range entry, as in the [dynamic profiling docs](https://github.com/django-commons/django-silk/blob/master/docs/profiling.rst#dynamic-profiling):     ```python...",

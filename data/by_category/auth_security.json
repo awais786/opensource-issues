@@ -235,7 +235,7 @@
     "comments": 1,
     "labels": [],
     "body_preview": "Is your feature request related to a problem? Currently, django-simple-history supports customizing the database table name of historical models using the table_name parameter in HistoricalRecords and register().  However, when tracking Many-to-Many relationships using m2m_fields, the generated historical intermediate models do not appear to provide an equivalent option for customizing their datab...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
