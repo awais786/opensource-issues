@@ -4368,5 +4368,83 @@
     "taiga_us_url": null,
     "priority": "low",
     "category": "py_web"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165192",
+    "repo": "python/cpython",
+    "number": 165192,
+    "title": "getpass() with echo_char hangs or fails on some platforms",
+    "assignee": "awais786",
+    "assignee_name": "Awais",
+    "status": "assigned",
+    "assigned_at": "2027-01-01T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165185",
+    "repo": "python/cpython",
+    "number": 165185,
+    "title": "argparse: choice suggestion leaks repr() for StrEnum and str subclasses",
+    "assignee": "awais786",
+    "assignee_name": "Awais",
+    "status": "assigned",
+    "assigned_at": "2027-01-01T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/chroma-core/chroma/issues/8158",
+    "repo": "chroma-core/chroma",
+    "number": 8158,
+    "title": "[Bug]: Legacy Python HNSW: interrupted first persist after pickle close causes AttributeError on reopen",
+    "assignee": "jawad-khan",
+    "assignee_name": "Jawad",
+    "status": "assigned",
+    "assigned_at": "2027-01-01T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "ai_skills"
+  },
+  {
+    "url": "https://github.com/openai/openai-python/issues/4600",
+    "repo": "openai/openai-python",
+    "number": 4600,
+    "title": "Querystring(array_format=\"comma\") serializes empty and all-None arrays as \"a=\" instead of omitting the key",
+    "assignee": "jawad-khan",
+    "assignee_name": "Jawad",
+    "status": "assigned",
+    "assigned_at": "2027-01-01T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "ai_skills"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165173",
+    "repo": "python/cpython",
+    "number": 165173,
+    "title": "ipaddress: exploded drops the prefix length and scope ID of IPv4-mapped IPv6 addresses",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2027-01-01T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165177",
+    "repo": "python/cpython",
+    "number": 165177,
+    "title": "Tuple arguments are unpacked by PyErr_SetObject() and \"O\" call formats in several places",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2027-01-01T04:01:01Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
   }
 ]
