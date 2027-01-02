@@ -16,7 +16,7 @@
     "comments": 1,
     "labels": [],
     "body_preview": "### Discussed in https://github.com/encode/django-rest-framework/discussions/10184  <div type='discussions-op-text'>  <sup>Originally posted by **MadaraUchiha-tech** December 25, 2026</sup> When form data has several values for the same field inside a `many=True` nested serializer, only the last value is kept. There is no error, so for file uploads the other files are just lost.  ```python from d...",
-    "is_new": true,
+    "is_new": false,
     "priority": "low",
     "is_bug": false,
     "is_feature": false,
