@@ -4446,5 +4446,57 @@
     "taiga_us_url": null,
     "priority": "high",
     "category": "py_core"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165331",
+    "repo": "python/cpython",
+    "number": 165331,
+    "title": "ast.unparse drops required parentheses in with statements",
+    "assignee": "awais786",
+    "assignee_name": "Awais",
+    "status": "assigned",
+    "assigned_at": "2027-01-02T04:01:05Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/BerriAI/litellm/issues/62929",
+    "repo": "BerriAI/litellm",
+    "number": 62929,
+    "title": "[Bug]: token_counter undercounts tool parameters whose enum omits a type",
+    "assignee": "jawad-khan",
+    "assignee_name": "Jawad",
+    "status": "assigned",
+    "assigned_at": "2027-01-02T04:01:05Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "ai_skills"
+  },
+  {
+    "url": "https://github.com/python/cpython/issues/165315",
+    "repo": "python/cpython",
+    "number": 165315,
+    "title": "Unbound cache growth on `codecs.lookup`",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2027-01-02T04:01:05Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
+  },
+  {
+    "url": "https://github.com/python/mypy/issues/22811",
+    "repo": "python/mypy",
+    "number": 22811,
+    "title": "dmypy loses \"used before definition\" errors after another file is edited",
+    "assignee": "valkrypton",
+    "assignee_name": "Ali",
+    "status": "assigned",
+    "assigned_at": "2027-01-02T04:01:05Z",
+    "taiga_us_url": null,
+    "priority": "high",
+    "category": "py_core"
   }
 ]
